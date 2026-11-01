@@ -2,23 +2,38 @@
   "routes": [
     {
       "src": "/index\\.html",
-      "status": 404
+      "headers": {
+        "Location": "/"
+      },
+      "status": 301
     },
     {
       "src": "/washing-machine-repair\\.html",
-      "status": 404
+      "headers": {
+        "Location": "/washing-machine-repair"
+      },
+      "status": 301
     },
     {
       "src": "/dryer-repair\\.html",
-      "status": 404
+      "headers": {
+        "Location": "/dryer-repair"
+      },
+      "status": 301
     },
     {
       "src": "/dishwasher-repair\\.html",
-      "status": 404
+      "headers": {
+        "Location": "/dishwasher-repair"
+      },
+      "status": 301
     },
     {
       "src": "/ac-repair\\.html",
-      "status": 404
+      "headers": {
+        "Location": "/ac-repair"
+      },
+      "status": 301
     },
     {
       "src": "/washing-machine-repair",
